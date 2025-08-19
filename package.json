@@ -1,0 +1,18 @@
+{
+  "name": "chatbot",
+  "version": "1.0.0",
+  "description": "1. Chatbot using langgraph 2. Simple chat using llm 3. RAG based system 4. Tool integration 5. User Interface 6. Langsmith monitoring 7. Short term vs Long term memory",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@langchain/google-genai": "^0.2.16",
+    "@langchain/langgraph": "^0.4.5",
+    "nodemon": "^3.1.10"
+  }
+}
